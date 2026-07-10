@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-shimmer: shimmer 3.5s ease-in-out infinite;
+  --animate-gradient-shift: gradientShift 6s ease-in-out infinite;
+  --animate-float: float 6s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(200%); }
+}
+
+@keyframes gradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-14px); }
+}
